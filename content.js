@@ -65,50 +65,50 @@ const SITE = {
                all as a percent of the page width.
      opens   = which project it opens, by title.
      phone   = "full" or "half" width on a phone, where pictures stack.
-     An entry with heading and text starts a new section, with a line above it.
-     Three columns start at x = 0, 34.5 and 69. Keep to those and things line up. */
+     An entry with heading and text starts a new section.
+     Three columns start at x = 0, 34.5 and 69. Let pictures overlap a little at the edges, never over text. */
   spread: [
     { image: "cutout-truck-ramp.webp", size: [1000, 779], x: 69, y: 0, w: 31, phone: "full", opens: "Skateboard truck ramp",
       caption: "Ramp built around a real skateboard truck", alt: "Blue ramp with a full-sized metal skateboard truck set into the top edge." },
 
-    { x: 0, y: 30, w: 31, heading: "Graffiti lettering",
+    { x: 69, y: 27, w: 31, heading: "Graffiti lettering",
       text: "One word, drawn in Procreate and reworked from first outline to final color." },
-    { image: "nuyorican-lettering.webp", size: [1300, 593], x: 34.5, y: 32, w: 31, phone: "full", opens: "Nuyorican",
+    { image: "nuyorican-lettering.webp", size: [1300, 593], x: 0, y: 28, w: 36.5, phone: "full", opens: "Nuyorican",
       caption: "Nuyorican, Procreate", alt: "Graffiti lettering that reads Nuyorican, on purple bubbles." },
-    { image: "nuyorican-twelve-stages.jpg", size: [1624, 766], x: 69, y: 32, w: 31, phone: "full", opens: "Nuyorican",
+    { image: "nuyorican-twelve-stages.jpg", size: [1624, 766], x: 35.7, y: 29, w: 29.8, phone: "full", opens: "Nuyorican",
       caption: "Nuyorican, twelve stages", alt: "Twelve stages of the lettering, from line drawing to final color." },
 
-    { x: 0, y: 52, w: 31, heading: "Fingerboard design and fabrication",
+    { x: 0, y: 48, w: 31, heading: "Fingerboard design and fabrication",
       text: "Exploring engineering through skateboarding: a miniature skatepark, a finished board, and the wood and shaping behind it." },
-    { image: "fingerboard-ramps.jpg", size: [1097, 628], x: 34.5, y: 54, w: 65.5, phone: "full", opens: "Fingerboard ramps",
+    { image: "fingerboard-ramps.jpg", size: [1097, 628], x: 34.5, y: 50, w: 65.5, phone: "full", opens: "Fingerboard ramps",
       caption: "Miniature skatepark", alt: "Four blue ramps around a cutting mat, with a hand riding a fingerboard in the middle." },
-    { image: "details-in-hand.jpg", size: [1288, 854], x: 0, y: 70.9, w: 31, phone: "full", opens: "Fingerboard deck",
+    { image: "details-in-hand.jpg", size: [1288, 854], x: 0, y: 66.9, w: 31, phone: "full", opens: "Fingerboard deck",
       caption: "Details, in hand", alt: "Six black and white close-ups: hands holding decks, a wheel, a pencil edge and layered wood." },
-    { image: "cutout-board-with-wheels.webp", size: [1131, 278], x: 0, y: 99.4, w: 31, phone: "full", opens: "Fingerboard deck with wheels",
+    { image: "cutout-board-with-wheels.webp", size: [1131, 278], x: 0, y: 95.4, w: 31, phone: "full", opens: "Fingerboard deck with wheels",
       caption: "Fingerboard deck with wheels", alt: "Side view of a finished fingerboard with pale green wheels." },
-    { image: "cutout-half-pipe.webp", size: [636, 188], x: 34.5, y: 97.8, w: 31, phone: "full", opens: "Fingerboard ramps",
+    { image: "cutout-half-pipe.webp", size: [636, 188], x: 34.5, y: 93.8, w: 31, phone: "full", opens: "Fingerboard ramps",
       caption: "Half pipe", alt: "Long blue half pipe with flat platforms at both ends." },
-    { image: "cutout-wood-sheets.webp", size: [868, 1064], x: 69, y: 85, w: 29, phone: "half", opens: "Wood to make fingerboards",
+    { image: "cutout-wood-sheets.webp", size: [868, 1064], x: 69, y: 81, w: 29, phone: "half", opens: "Wood to make fingerboards",
       caption: "Wood to make fingerboards", alt: "Light and dark sheets of thin wood fanned out." },
-    { image: "cutout-quarter-pipe.webp", size: [384, 317], x: 34.5, y: 121.6, w: 18, phone: "half", opens: "Fingerboard ramps",
+    { image: "cutout-quarter-pipe.webp", size: [384, 317], x: 34.5, y: 117.6, w: 18, phone: "half", opens: "Fingerboard ramps",
       caption: "Quarter pipe", alt: "Blue quarter pipe with a pencil along the top edge and skate stickers on the side." },
-    { image: "fingerboard-deck.jpg", size: [1290, 1010], x: 0, y: 112.2, w: 31, phone: "full", opens: "Fingerboard deck",
+    { image: "fingerboard-deck.jpg", size: [1290, 1010], x: 0, y: 108.2, w: 31, phone: "full", opens: "Fingerboard deck",
       caption: "Fingerboard deck", alt: "A bare fingerboard deck held by one end, showing its curved profile." },
-    { image: "cutout-bank.webp", size: [234, 211], x: 55, y: 127, w: 10.5, phone: "half", opens: "Fingerboard ramps",
+    { image: "cutout-bank.webp", size: [234, 211], x: 55, y: 123, w: 10.5, phone: "half", opens: "Fingerboard ramps",
       caption: "Bank", alt: "Small blue sloped ramp." },
-    { image: "cutout-box-with-rail.webp", size: [324, 197], x: 69, y: 124.3, w: 20, phone: "half", opens: "Fingerboard ramps",
+    { image: "cutout-box-with-rail.webp", size: [324, 197], x: 69, y: 120.3, w: 20, phone: "half", opens: "Fingerboard ramps",
       caption: "Box with pencil rail", alt: "Red and blue box with a pencil across the top as a rail." },
 
-    { x: 0, y: 143, w: 31, heading: "Architectural drafting",
+    { x: 69, y: 136, w: 31, heading: "Architectural drafting",
       text: "Plans, an elevation and a street study, all drawn by hand." },
-    { image: "interior-floor-plan.jpg", size: [1330, 870], x: 34.5, y: 145, w: 65.5, phone: "full", opens: "Interior floor plan",
+    { image: "interior-floor-plan.jpg", size: [1330, 870], x: 0, y: 138, w: 65.5, phone: "full", opens: "Interior floor plan",
       caption: "Interior floor plan, ½″ = 1′–0″", alt: "Colored floor plan of a living space with two red sofas, tables and a plank floor." },
-    { image: "fire-escape-graffiti-study.jpg", size: [1300, 1270], x: 0, y: 157.5, w: 31, phone: "half", opens: "Fire escape and graffiti study",
+    { image: "fire-escape-graffiti-study.jpg", size: [1300, 1270], x: 64.2, y: 150.5, w: 35.8, phone: "half", opens: "Fire escape and graffiti study",
       caption: "Fire escape and graffiti study", alt: "Drawing of a building front with a fire escape, ladder and large graffiti lettering." },
-    { image: "residential-floor-plan.jpg", size: [950, 965], x: 0, y: 192, w: 31, phone: "half", opens: "House floor plan",
-      caption: "House floor plan", alt: "Floor plan of an L-shaped home with a kitchen, bathroom, stairs, living area and grand piano." },
-    { image: "building-elevation.jpg", size: [1290, 890], x: 34.5, y: 192, w: 45.7, phone: "full", opens: "Building elevation",
+    { image: "building-elevation.jpg", size: [1290, 890], x: 0, y: 185.5, w: 57.5, phone: "full", opens: "Building elevation",
       caption: "Building elevation, ¼″ = 1′–0″", alt: "Line drawing of a two-part building with arched windows and a curved roofline." },
+    { image: "residential-floor-plan.jpg", size: [950, 965], x: 55.5, y: 191, w: 44.5, phone: "half", opens: "House floor plan",
+      caption: "House floor plan", alt: "Floor plan of an L-shaped home with a kitchen, bathroom, stairs, living area and grand piano." },
   ],
 
   experience: [

@@ -76,9 +76,13 @@ if (SITE.name !== "First Last") document.title = SITE.name;
 
 // The collage
 const projects = SITE.projects;
+// Make the collage as tall as its lowest picture, so nothing can land on the next section.
+const lowest = Math.max(...SITE.spread.map((i) => i.y + (i.size ? (i.w * i.size[1]) / i.size[0] : 12)));
+document.querySelector(".sheet").style.setProperty("--height", lowest.toFixed(1));
 SITE.spread.forEach((item) => {
   const li = el("li", item.heading ? "note" : item.phone);
   li.style.cssText = `--x:${item.x};--y:${item.y};--w:${item.w}`;
+  if (/\.webp$/.test(item.image)) li.style.zIndex = 1; // cut-outs sit on top of photos
   if (item.heading) {
     li.append(el("h2", "", item.heading), el("p", "", item.text));
     $("sheet").append(li);
