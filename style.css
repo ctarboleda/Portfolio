@@ -82,8 +82,8 @@ main h2 { padding-bottom: 16px; border-bottom: 1px solid var(--rule); }
 
 /* The collage. Positions come from content.js, as a percent of its width. */
 .spread { container-type: inline-size; }
-.sheet { position: relative; height: 121cqw; }
-.sheet .statement { width: 70cqw; }
+.sheet { position: relative; height: 138cqw; }
+.sheet .statement { width: 67cqw; }
 .sheet li { position: absolute; left: calc(var(--x) * 1cqw); top: calc(var(--y) * 1cqw); width: calc(var(--w) * 1cqw); }
 .sheet button { display: block; width: 100%; text-align: left; }
 .caption { display: block; margin-top: 6px; font-size: 12px; line-height: 1.3; }
@@ -131,9 +131,10 @@ body:has(dialog[open]) { overflow: hidden; }
 .viewer-stage { overflow-y: auto; padding: var(--edge); display: flex; flex-direction: column; gap: var(--gap); }
 .viewer-stage:focus-visible { outline-offset: -4px; }
 .viewer-stage .picture { margin: auto; width: 100%; }
-.viewer-stage img { width: auto; max-width: 100%; margin: auto; }
+.viewer-stage video { display: block; height: auto; }
+.viewer-stage img, .viewer-stage video { width: auto; max-width: 100%; margin: auto; }
 .viewer-stage .picture { max-width: none !important; }
-.viewer-stage img, .viewer-stage svg { max-height: calc(100dvh - 2 * var(--edge)); object-fit: contain; }
+.viewer-stage img, .viewer-stage video, .viewer-stage svg { max-height: calc(100dvh - 2 * var(--edge)); object-fit: contain; }
 .viewer-panel { background: var(--panel-bg); border-left: 1.5px solid var(--rule); padding: var(--edge); overflow-y: auto; display: flex; flex-direction: column; }
 .viewer-controls { display: flex; flex-direction: column; align-items: flex-start; margin-bottom: 40px; }
 .viewer-controls button { font-weight: 700; font-size: 19px; line-height: 1.2; text-transform: uppercase; letter-spacing: -0.01em; padding: 5px 0; white-space: nowrap; }
@@ -173,7 +174,7 @@ body:has(dialog[open]) { overflow: hidden; }
   .viewer-controls button { font-size: 15px; padding: 13px 0; }
   .viewer-text { margin-top: 0; }
   .viewer-text .meta { margin: 4px 0 10px; }
-  .viewer-stage img, .viewer-stage svg { max-height: 60dvh; }
+  .viewer-stage img, .viewer-stage video, .viewer-stage svg { max-height: 60dvh; }
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -60,6 +60,16 @@ function picture(src, alt, shape, size) {
   return box;
 }
 
+function clip(p) {
+  const v = document.createElement("video");
+  Object.assign(v, { src: p.video, poster: p.image, controls: true, muted: true, playsInline: true, loop: true, preload: "metadata" });
+  [v.width, v.height] = p.size;
+  v.setAttribute("aria-label", `${plain(p.title)}, time-lapse video. ${p.alt || ""}`);
+  const box = el("span", "picture");
+  box.append(v);
+  return box;
+}
+
 // Name and statement
 document.querySelectorAll("[data-text]").forEach((n) => write(n, SITE[n.dataset.text]));
 if (SITE.name !== "First Last") document.title = SITE.name;
@@ -96,7 +106,7 @@ function openProject(i) {
   const p = projects[current];
   const alt = p.alt || plain(p.title);
   $("viewer-stage").replaceChildren(
-    picture(p.image, alt, SHAPES[0], p.size),
+    p.video ? clip(p) : picture(p.image, alt, SHAPES[0], p.size),
     ...(p.more || []).map((src, n) => picture(src, `${alt}, view ${n + 2}`))
   );
   $("viewer-stage").scrollTop = 0;
@@ -105,6 +115,7 @@ function openProject(i) {
   write($("viewer-desc"), p.description);
   if (!viewer.open) viewer.showModal();
 }
+viewer.addEventListener("close", () => $("viewer-stage").replaceChildren()); // stops any video
 $("close").onclick = () => viewer.close();
 $("prev").onclick = () => openProject(current - 1);
 $("next").onclick = () => openProject(current + 1);
