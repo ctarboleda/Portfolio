@@ -1,0 +1,101 @@
+/* THIS IS THE ONLY FILE YOU NEED TO EDIT.
+
+   - Keep the "quotes" and the commas at the end of lines.
+   - Anything in [square brackets] shows in grey on the site, meaning
+     "still to be written". Remove the brackets when you fill it in.
+   - Images: put a file in the images folder with the name listed here and it
+     appears by itself. Until then a white shape holds its place.
+*/
+
+const SITE = {
+  name: "Christian Arboleda",
+
+  statement: "Christian Arboleda is an artist, designer, skateboarder and aspiring engineer in New York. Class of 2027.",
+
+  /* Introduces the group of pieces below it. */
+  feature: {
+    title: "Fingerboard design and fabrication",
+    text: "Exploring engineering through skateboarding: a miniature skatepark, a finished board, and the wood and shaping behind it.",
+  },
+
+  /* PROJECTS: what opens when someone taps a picture.
+     image = the main photo, more = extra pictures under it.
+     alt   = what the picture shows, read aloud to people who can't see it.
+     size  = the picture's [width, height] in pixels. */
+  projects: [
+    { title: "Fingerboard ramps", year: "", medium: "", image: "images/fingerboard-ramps.jpg", size: [1097, 628],
+      more: ["images/cutout-quarter-pipe.webp", "images/cutout-half-pipe.webp", "images/cutout-box-with-rail.webp", "images/cutout-bank.webp"],
+      alt: "Four blue ramps around a cutting mat, with a hand riding a fingerboard in the middle.",
+      description: "A quarter pipe, a half pipe, a bank and a box, built to fingerboard scale. Each one is a geometry problem: the curve has to be smooth enough to roll through, and the structure stiff enough to ride. Pencils do the job of coping and grind rail." },
+    { title: "Fingerboard deck with wheels", year: "", medium: "Wood, metal trucks, wheels", image: "images/fingerboard-deck-with-wheels.jpg", size: [1290, 780],
+      more: ["images/cutout-board-with-wheels.webp"],
+      alt: "Side view of a fingerboard with layered wood edges and pale green wheels.",
+      description: "A layered wood deck with a graphic on the underside, fitted with trucks and wheels." },
+    { title: "Wood to make fingerboards", year: "", medium: "", image: "images/wood-to-make-fingerboards.jpg", size: [1101, 1180],
+      more: ["images/cutout-deck-layers.webp"],
+      alt: "Light and dark sheets of thin wood fanned out on a cutting mat, beside a finished deck.",
+      description: "The thin sheets that become a deck, next to a finished one showing its layers." },
+    { title: "Fingerboard deck", year: "", medium: "Layered wood", image: "images/fingerboard-deck.jpg", size: [1290, 1010],
+      more: ["images/details-in-hand.jpg"],
+      alt: "A bare fingerboard deck held by one end, showing its curved profile.",
+      description: "Seen from the side, with the nose and tail bent up from a flat middle." },
+  ],
+
+  /* SPREAD: the collage on the front page.
+     x, y, w = distance from the left, distance from the top, and width,
+               all as a percent of the page width.
+     opens   = which project it opens, by title.
+     phone   = "full" or "half" width on a phone, where pictures stack. */
+  spread: [
+    { image: "images/cutout-quarter-pipe.webp", size: [384, 321], x: 73, y: 0, w: 26, phone: "half", opens: "Fingerboard ramps",
+      caption: "Quarter pipe", alt: "Blue quarter pipe with a pencil along the top edge and skate stickers on the side." },
+    { image: "images/cutout-half-pipe.webp", size: [636, 188], x: 0, y: 23, w: 37, phone: "full", opens: "Fingerboard ramps",
+      caption: "Half pipe", alt: "Long blue half pipe with flat platforms at both ends." },
+    { image: "images/fingerboard-ramps.jpg", size: [1097, 628], x: 40, y: 26, w: 60, phone: "full", opens: "Fingerboard ramps",
+      caption: "Miniature skatepark", alt: "Four blue ramps around a cutting mat, with a hand riding a fingerboard in the middle." },
+    { image: "images/details-in-hand.jpg", size: [1288, 854], x: 0, y: 39, w: 37, phone: "full", opens: "Fingerboard deck",
+      caption: "Details, in hand", alt: "Six black and white close-ups: hands holding decks, a wheel, a pencil edge and layered wood." },
+    { text: true, x: 0, y: 69, w: 34 },
+    { image: "images/cutout-wood-sheets.webp", size: [868, 1064], x: 67, y: 55, w: 33, phone: "half", opens: "Wood to make fingerboards",
+      caption: "Wood to make fingerboards", alt: "Light and dark sheets of thin wood fanned out." },
+    { image: "images/cutout-deck-layers.webp", size: [510, 253], x: 40, y: 82, w: 25, phone: "half", opens: "Wood to make fingerboards",
+      caption: "Deck, showing its layers", alt: "Edge of a finished deck with alternating light and dark layers." },
+    { image: "images/cutout-board-with-wheels.webp", size: [1131, 278], x: 39, y: 67, w: 29, phone: "full", opens: "Fingerboard deck with wheels",
+      caption: "Fingerboard deck with wheels", alt: "Side view of a finished fingerboard with pale green wheels." },
+    { image: "images/fingerboard-deck.jpg", size: [1290, 1010], x: 0, y: 87, w: 36, phone: "full", opens: "Fingerboard deck",
+      caption: "Fingerboard deck", alt: "A bare fingerboard deck held by one end, showing its curved profile." },
+    { image: "images/cutout-box-with-rail.webp", size: [324, 197], x: 40, y: 101, w: 24, phone: "half", opens: "Fingerboard ramps",
+      caption: "Box with pencil rail", alt: "Red and blue box with a pencil across the top as a rail." },
+    { image: "images/cutout-bank.webp", size: [234, 211], x: 82, y: 101, w: 16, phone: "half", opens: "Fingerboard ramps",
+      caption: "Bank", alt: "Small blue sloped ramp." },
+    { image: "images/cutout-wheel.webp", size: [103, 101], x: 69, y: 106, w: 8, phone: "half", opens: "Fingerboard deck with wheels",
+      caption: "Wheel", alt: "Pale green fingerboard wheel, seen straight on." },
+  ],
+
+  experience: [
+    { dates: "Summers 2024 to 2026", title: "Columbia University, IT Department", role: "Student worker, AV field engineering",
+      text: "Helped install, set up and troubleshoot audiovisual systems across the university, working under an AV field engineer. Selected three summers in a row." },
+    { dates: "2023 to now", title: "ESCAPEizm Threads", role: "Co-owner and chief designer",
+      text: "Design the artwork, branding and apparel graphics, and take client projects from first idea to finished shirt." },
+    { dates: "2023 to 2024", title: "Free Arts Program, featured through Sotheby’s", role: "Participant",
+      text: "" },
+    { dates: "Annual", title: "LaGuardia High School exhibitions", role: "Featured artist",
+      text: "" },
+    { dates: "Graduating June 2027", title: "Fiorello H. LaGuardia High School", role: "Fine Arts major",
+      text: "Music & Art and Performing Arts, New York." },
+  ],
+
+  /* Optional. Add a photo to images/ and write "images/portrait.jpg" here. */
+  portrait: "",
+  about: [
+    "I’m a senior at LaGuardia High School in New York City, where I major in Fine Arts. I’m also a designer, a skateboarder and an aspiring engineer, curious about how things work and how they could work better.",
+    "Skateboarding got me building. I design and make miniature skateboards and skatepark structures, which has let me explore geometry, materials, structure and function with my own hands.",
+    "ESCAPEizm Threads, the clothing brand I co-own, taught me to turn an idea into a product someone can wear. Three summers on Columbia University’s audiovisual and IT team pulled me further into technology and solving technical problems.",
+    "I like taking an idea, working out what it could be and making it real. I want to study engineering to gain the technical knowledge to do that with bigger problems.",
+  ],
+
+  email: "christian.t.arboleda@gmail.com",
+  links: [
+    // { label: "ESCAPEizm Threads", url: "https://..." },
+  ],
+};

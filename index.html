@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Christian Arboleda</title>
+  <meta name="description" content="Portfolio of Christian Arboleda, a New York artist, designer and aspiring engineer.">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Christian Arboleda">
+  <meta property="og:description" content="Artist, designer, skateboarder and aspiring engineer in New York.">
+  <!-- Once the site is live, add these two with its real address:
+       link rel="canonical" and meta property="og:image" pointing at images/christian-arboleda-portfolio-preview.jpg -->
+
+  <!-- Keeps the site out of search engines. Delete this line when you want Google to list it. -->
+  <meta name="robots" content="noindex">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23d8d7d1'/%3E%3Cpath d='M6 26V14h7V6h13v20z' fill='%23fff'/%3E%3C/svg%3E">
+  <link rel="preload" href="fonts/host-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#work">Skip to work</a>
+
+  <header class="panel">
+    <a class="name" href="#top" data-text="name"></a>
+    <nav aria-label="Main">
+      <a href="#work">Work</a>
+      <a href="#experience">Experience</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <p class="fields">Art<br>Design<br>Technology<br>Engineering</p>
+    <!-- Shows details of whichever piece is under the cursor. -->
+    <div class="readout" id="readout" aria-hidden="true"></div>
+  </header>
+
+  <main id="top">
+    <section id="work" class="spread">
+      <div class="sheet">
+        <h1 class="statement" data-text="statement"></h1>
+        <ul id="sheet"></ul>
+      </div>
+    </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+      <ul class="rows" id="rows"></ul>
+    </section>
+
+    <section id="about">
+      <h2>About</h2>
+      <div class="about">
+        <div class="portrait" id="portrait"></div>
+        <div class="prose" id="about-text"></div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <a class="email" id="email"></a>
+      <ul class="links" id="links"></ul>
+    </section>
+  </main>
+
+  <dialog id="viewer" aria-labelledby="viewer-title">
+    <div role="region" class="viewer-stage" id="viewer-stage" tabindex="0" aria-label="Pictures"></div>
+    <div class="viewer-panel">
+      <div class="viewer-controls">
+        <button type="button" id="close">Close</button>
+        <button type="button" id="prev">Previous</button>
+        <button type="button" id="next">Next</button>
+      </div>
+      <div class="viewer-text">
+        <h2 id="viewer-title" aria-live="polite"></h2>
+        <p class="meta" id="viewer-meta"></p>
+        <p id="viewer-desc"></p>
+      </div>
+    </div>
+  </dialog>
+
+  <noscript><p class="statement">This portfolio needs JavaScript turned on.</p></noscript>
+  <script src="content.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
