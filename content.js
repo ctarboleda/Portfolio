@@ -124,6 +124,10 @@ const SITE = {
       text: "Music & Art and Performing Arts, New York." },
   ],
 
+  /* The file people get from "Download resume". To update it, upload a new PDF
+     with this same name. Leave out his phone number: the site is public. */
+  resume: "christian-arboleda-resume.pdf",
+
   /* Optional. Upload a photo and write "portrait.jpg" here. */
   portrait: "",
   about: [

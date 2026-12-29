@@ -139,6 +139,11 @@ else $("portrait").remove();
 SITE.about.forEach((t) => $("about-text").append(el("p", "", t)));
 $("email").textContent = SITE.email;
 $("email").href = `mailto:${SITE.email}`;
+document.querySelectorAll("[data-resume]").forEach((a) => {
+  if (!SITE.resume) { a.remove(); return; }
+  a.href = SITE.resume;
+  a.download = "";
+});
 SITE.links.forEach(({ label, url }) => {
   const li = el("li");
   const a = el("a", "", label);

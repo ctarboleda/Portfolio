@@ -92,7 +92,7 @@ main h2 { padding-bottom: 16px; border-bottom: 1px solid var(--rule); }
 .shape { fill: var(--panel-bg); }
 .sheet button:focus-visible .caption { text-decoration: underline; text-underline-offset: 3px; }
 @media (hover: hover) {
-  .panel nav a:hover, .viewer-controls button:hover, .email:hover, .links a:hover { color: var(--accent); }
+  .panel nav a:hover, .viewer-controls button:hover, .email:hover, .resume:hover, .links a:hover { color: var(--accent); }
   .sheet button:hover .caption { text-decoration: underline; text-underline-offset: 3px; }
 }
 
@@ -118,6 +118,7 @@ main h2 { padding-bottom: 16px; border-bottom: 1px solid var(--rule); }
   font-size: clamp(1rem, 5.4vw, 6.5rem); line-height: 1.1; letter-spacing: -0.045em;
   text-decoration-thickness: 1px; text-underline-offset: 0.12em; overflow-wrap: anywhere;
 }
+.resume { display: table; margin-top: 12px; padding: 10px 0; font-weight: 700; font-size: 19px; line-height: 1.2; text-underline-offset: 0.18em; text-decoration-thickness: 1px; }
 .links { display: flex; flex-wrap: wrap; gap: 0 24px; margin: 16px 0 var(--edge); }
 .links a { display: inline-block; padding: 10px 0; }
 
