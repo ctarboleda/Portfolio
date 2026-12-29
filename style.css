@@ -82,7 +82,7 @@ main h2 { padding-bottom: 16px; border-bottom: 1px solid var(--rule); }
 
 /* The collage. Positions come from content.js, as a percent of its width. */
 .spread { container-type: inline-size; }
-.sheet { position: relative; height: 138cqw; }
+.sheet { position: relative; height: 193cqw; }
 .sheet .statement { width: 67cqw; }
 .sheet li { position: absolute; left: calc(var(--x) * 1cqw); top: calc(var(--y) * 1cqw); width: calc(var(--w) * 1cqw); }
 .sheet button { display: block; width: 100%; text-align: left; }

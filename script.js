@@ -77,10 +77,10 @@ if (SITE.name !== "First Last") document.title = SITE.name;
 // The collage
 const projects = SITE.projects;
 SITE.spread.forEach((item) => {
-  const li = el("li", item.text ? "note" : item.phone);
+  const li = el("li", item.heading ? "note" : item.phone);
   li.style.cssText = `--x:${item.x};--y:${item.y};--w:${item.w}`;
-  if (item.text) {
-    li.append(el("h2", "", SITE.feature.title), el("p", "", SITE.feature.text));
+  if (item.heading) {
+    li.append(el("h2", "", item.heading), el("p", "", item.text));
     $("sheet").append(li);
     return;
   }
