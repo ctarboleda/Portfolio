@@ -92,7 +92,7 @@ main h2 { padding-bottom: 16px; border-bottom: 1px solid var(--rule); }
 .shape { fill: var(--panel-bg); }
 .sheet button:focus-visible .caption { text-decoration: underline; text-underline-offset: 3px; }
 @media (hover: hover) {
-  .panel nav a:hover, .viewer-controls button:hover, .email:hover, .resume:hover, .links a:hover { color: var(--accent); }
+  .panel nav a:hover, .viewer-controls button:hover, .close:hover, .email:hover, .resume:hover, .links a:hover { color: var(--accent); }
   .sheet button:hover .caption { text-decoration: underline; text-underline-offset: 3px; }
 }
 
@@ -137,6 +137,9 @@ body:has(dialog[open]) { overflow: hidden; }
 .viewer-stage .picture { max-width: none !important; }
 .viewer-stage img, .viewer-stage video, .viewer-stage svg { max-height: calc(100dvh - 2 * var(--edge)); object-fit: contain; }
 .viewer-panel { background: var(--panel-bg); border-left: 1.5px solid var(--rule); padding: var(--edge); overflow-y: auto; display: flex; flex-direction: column; }
+.close { position: fixed; z-index: 1; top: 8px; right: 8px; width: 48px; height: 48px; display: grid; place-items: center; background: var(--panel-bg); }
+.close svg { width: 26px; height: 26px; fill: none; stroke: currentColor; stroke-width: 2.5; }
+.close:focus-visible { outline-offset: -4px; }
 .viewer-controls { display: flex; flex-direction: column; align-items: flex-start; margin-bottom: 40px; }
 .viewer-controls button { font-weight: 700; font-size: 19px; line-height: 1.2; text-transform: uppercase; letter-spacing: -0.01em; padding: 5px 0; white-space: nowrap; }
 .viewer-text { margin-top: auto; }
